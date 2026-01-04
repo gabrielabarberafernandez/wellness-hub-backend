@@ -1,0 +1,107 @@
+🧘‍♀️ Wellness Hub – Fullstack Wellness App
+
+Wellness Hub es una aplicación fullstack de bienestar personal que permite a los usuarios registrar su estado de ánimo diario, añadir notas y visualizar su historial emocional de forma privada y segura.
+
+El proyecto integra frontend en React y backend con Node.js, incluyendo autenticación real, persistencia de datos y control de acceso por usuario.
+
+🚀 Funcionalidades
+
+Registro y login de usuarios
+
+Autenticación con JWT
+
+Persistencia de sesión (localStorage)
+
+CRUD completo de estados de ánimo
+
+Estados asociados al usuario autenticado
+
+Comunicación frontend ↔ backend con CORS configurado
+
+Interfaz sencilla y funcional
+
+🧱 Stack tecnológico
+Frontend
+
+React
+
+TypeScript
+
+Vite
+
+Fetch API
+
+Backend
+
+Node.js
+
+Express
+
+TypeScript
+
+MongoDB + Mongoose
+
+JWT (JSON Web Tokens)
+
+bcrypt
+
+CORS
+
+Infraestructura
+
+MongoDB Atlas
+
+Variables de entorno (.env)
+
+Git & GitHub
+
+🔐 Seguridad
+
+Contraseñas hasheadas con bcrypt
+
+Rutas protegidas mediante middleware JWT
+
+Acceso a datos limitado al usuario autenticado
+
+📂 Estructura del proyecto
+wellness-hub-backend/
+ ├── src/
+ │   ├── controllers/
+ │   ├── models/
+ │   ├── routes/
+ │   ├── middleware/
+ │   ├── app.ts
+ │   └── server.ts
+
+wellness-hub-frontend/
+ ├── src/
+ │   ├── components/
+ │   ├── App.tsx
+ │   └── main.tsx
+
+🧠 Aprendizajes clave
+
+Implementación de autenticación real con JWT
+
+Manejo de CORS en aplicaciones frontend + backend separadas
+
+Persistencia de sesión en el frontend
+
+Diseño de APIs REST seguras
+
+Integración completa de un CRUD fullstack
+
+🔮 Próximas mejoras
+
+Formulario de login dinámico
+
+Edición y borrado de moods desde el frontend
+
+Mejora de UI / UX
+
+Despliegue en producción (Render + Vercel)
+
+👩‍💻 Autora
+
+Desarrollado por Gabriela Barbera
+Fullstack Junior Developer
